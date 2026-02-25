@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>मराठी बायोडाटा मेकर</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="wizard-panel">
+      <header class="panel-head">
+        <p class="eyebrow">Marathi Marriage Biodata Maker</p>
+        <h1>मराठी बायोडाटा मेकर</h1>
+        <p class="subtext">एकेक प्रश्न भरा, शेवटी प्रिंट करून PDF सेव्ह करा.</p>
+      </header>
+
+      <div class="progress-wrap" aria-label="Progress">
+        <div id="progressText" class="progress-text">1 / 1</div>
+        <div class="progress-bar"><div id="progressFill"></div></div>
+      </div>
+
+      <form id="wizardForm" class="question-card">
+        <p id="questionSection" class="question-section"></p>
+        <label id="questionLabel" for="answerInput" class="question-label"></label>
+        <p id="questionHint" class="question-hint"></p>
+
+        <div id="inputHost" class="input-host"></div>
+
+        <div class="actions">
+          <button type="button" id="prevBtn" class="btn btn-secondary">मागे</button>
+          <button type="submit" id="nextBtn" class="btn btn-primary">पुढे</button>
+        </div>
+      </form>
+
+      <section class="utility-card">
+        <h2>झटपट कृती</h2>
+        <div class="utility-actions">
+          <button id="previewBtn" class="btn btn-secondary" type="button">पूर्वावलोकन अपडेट</button>
+          <button id="printBtn" class="btn btn-primary" type="button">PDF साठी प्रिंट</button>
+          <button id="resetBtn" class="btn btn-danger" type="button">रीसेट</button>
+        </div>
+        <p class="small-note">PDF साठी `Print` → `Save as PDF` निवडा.</p>
+      </section>
+    </section>
+
+    <section class="preview-panel">
+      <div id="previewDocument" class="biodata-page">
+        <header class="biodata-header">
+          <div>
+            <p class="doc-kicker">विवाहासाठी बायोडाटा</p>
+            <h2 id="p_name">आपले नाव</h2>
+            <p class="subtitle" id="p_maritalStatusLine">वैवाहिक स्थिती : -</p>
+          </div>
+          <div class="photo-box">
+            <img id="photoPreview" alt="छायाचित्र" hidden>
+            <span id="photoPlaceholder">फोटो</span>
+          </div>
+        </header>
+
+        <section class="biodata-section">
+          <h3>वैयक्तिक माहिती</h3>
+          <div class="info-grid" id="personalGrid"></div>
+        </section>
+
+        <section class="biodata-section">
+          <h3>शिक्षण व नोकरी</h3>
+          <div class="info-grid" id="careerGrid"></div>
+        </section>
+
+        <section class="biodata-section">
+          <h3>कौटुंबिक माहिती</h3>
+          <div class="info-grid" id="familyGrid"></div>
+        </section>
+
+        <section class="biodata-section">
+          <h3>पत्ता व संपर्क</h3>
+          <div class="info-grid" id="contactGrid"></div>
+        </section>
+
+        <section class="biodata-section">
+          <h3>अपेक्षा</h3>
+          <p id="p_expectations" class="long-text">-</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
